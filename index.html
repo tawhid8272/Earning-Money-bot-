@@ -593,9 +593,8 @@
                 userData.dailyAdCount = newCount;
                 
                 let rewardAmount = 0;
-                if (taskType === 'miniApp') rewardAmount = 8;
-                else if (taskType !== 'inApp') rewardAmount = 5;
-
+                if (taskType === 'miniApp') rewardAmount = 10;
+                else if (taskType !== 'inApp') rewardAmount = 7;
                 if (rewardAmount > 0) {
                     await updateBalance(rewardAmount);
                     showAlert(`Congratulations! You have won ${rewardAmount} coins.`);
